@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "cli_version": "1.0.0-beta.6",
+  "cli_version": "1.4.0",
   "canonical_source": "installed Unity CLI help output",
   "generated_without_ai": true,
   "snapshots": [
@@ -9,21 +9,21 @@
       "architecture": "x86_64",
       "source": "live_help",
       "path": "snapshots/linux/help.json",
-      "sha256": "96598f03727f6f136ff22ffd13191356f87480a58e3da856741f52731eea6a30"
+      "sha256": "e567b443e41baaeecf293b9de28b6edabc8d80b54a2940d5b9f44f8517b6a4df"
     },
     {
       "platform": "macos",
       "architecture": "arm64",
       "source": "live_help",
       "path": "snapshots/macos/help.json",
-      "sha256": "76aecc32aa3b96c57c1bec027ddeab1b9182cb64ad1a3b3071f703b8a5bd5c16"
+      "sha256": "fe5c147801bedcc9f5d2e2f448c603df9b27d5f286e0fa933a612cc2f98ba9c4"
     },
     {
       "platform": "windows",
       "architecture": "amd64",
       "source": "live_help",
       "path": "snapshots/windows/help.json",
-      "sha256": "1c4762af7481693aaf06b1248ecd559ec0d87e18cc7fd4e581435716a09431f4"
+      "sha256": "4665ae4f6b9345c13bdc18a8ca686bc8097526a48b779d3c9da791f6ce7cc82e"
     }
   ]
 }
